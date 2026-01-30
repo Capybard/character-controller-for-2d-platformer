@@ -1,2 +1,2 @@
-# character-controller-for-2d-platformer
-Character controller for your 2D platformer game.
+# Character controller for 2D platformer
+Download, import into Godot Engine and run as a normal project.
