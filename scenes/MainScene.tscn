@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cqyt1mpbpaho3"]
+
+[ext_resource type="PackedScene" uid="uid://cesvvse6fd72g" path="res://actors/player/Player.tscn" id="1_echbf"]
+[ext_resource type="PackedScene" uid="uid://dewi3wjx2xjr8" path="res://actors/objects/Block.tscn" id="2_ibiss"]
+
+[node name="MainScene" type="Node2D" unique_id=81117390]
+
+[node name="Player" parent="." unique_id=1225700479 instance=ExtResource("1_echbf")]
+position = Vector2(0, -15)
+
+[node name="Blocks" type="Node2D" parent="." unique_id=312192567]
+
+[node name="Block" parent="Blocks" unique_id=1953916366 instance=ExtResource("2_ibiss")]
+scale = Vector2(20, 2)
+
+[node name="Block2" parent="Blocks" unique_id=777231501 instance=ExtResource("2_ibiss")]
+position = Vector2(-65, -21)
+scale = Vector2(2, 2)
+
+[node name="Block3" parent="Blocks" unique_id=1897664267 instance=ExtResource("2_ibiss")]
+position = Vector2(-123, -37)
+scale = Vector2(2, 2)
+
+[node name="Block4" parent="Blocks" unique_id=876293735 instance=ExtResource("2_ibiss")]
+position = Vector2(9, -39)
+scale = Vector2(2, 2)
+
+[node name="Block5" parent="Blocks" unique_id=1863318346 instance=ExtResource("2_ibiss")]
+position = Vector2(75, -60)
+scale = Vector2(2, 2)
